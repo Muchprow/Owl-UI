@@ -1,4 +1,4 @@
-<h1 align="center">Owl UI Framework v1.0.0</h1>
+<h1 align="center">Owl UI Framework</h1>
 
 <p align="center">
   A high-performance, lightweight Python GUI framework built on C backend (Raylib) with frameless window support, native Windows taskbar integration, and multi-language UTF-8 rendering out of the box.
