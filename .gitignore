@@ -1,0 +1,12 @@
+build/
+dist/
+*.egg-info/
+*.pyd
+*.so
+*.o
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
