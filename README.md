@@ -24,6 +24,14 @@ This project is licensed under the Mozilla Public License 2.0 (MPL 2.0) - see th
 
 ---
 
+## ☕ Support the Owl UI
+
+If Owl UI saved your time and made your Python apps faster, buy the Owl a coffee!
+
+- **USDT / ETH / Polygon (EVM):** `0x4B4d23cdeD10F5585B219066127422c62D8D09C6`
+
+---
+
 ## 📦 Installation
 
 ```bash
