@@ -1,0 +1,7 @@
+include *.c
+include *.h
+include *.png
+include *.a
+include LICENSE
+include README.md
+recursive-include owl *.py
